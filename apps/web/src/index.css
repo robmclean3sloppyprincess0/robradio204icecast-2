@@ -1,0 +1,114 @@
+/*
+  Rob Radio 204 — Live from the Peg
+  Palette from station logo: flame orange, magenta, cream, black
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Outfit", system-ui, sans-serif;
+  overflow-x: clip;
+  background-color: hsl(0 0% 4%);
+  color: hsl(40 33% 96%);
+}
+
+.font-display {
+  font-family: "Bebas Neue", "Outfit", sans-serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 40 33% 96%;
+    --card: 0 0% 8%;
+    --card-foreground: 40 33% 96%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 40 33% 96%;
+    --primary: 28 96% 55%;
+    --primary-foreground: 0 0% 6%;
+    --secondary: 330 75% 48%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14%;
+    --muted-foreground: 30 12% 68%;
+    --accent: 48 100% 55%;
+    --accent-foreground: 0 0% 8%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 28 96% 55%;
+    --radius: 1rem;
+
+    /* Brand tokens */
+    --console: 0 0% 7%;
+    --signal: 28 96% 55%;
+    --flame: 18 100% 52%;
+    --magenta: 330 85% 55%;
+    --hot-pink: 320 90% 58%;
+    --cream: 40 45% 92%;
+    --gold: 48 100% 55%;
+    --stage: 0 0% 5%;
+
+    --sidebar-background: 0 0% 6%;
+    --sidebar-foreground: 40 33% 96%;
+    --sidebar-primary: 28 96% 55%;
+    --sidebar-primary-foreground: 0 0% 6%;
+    --sidebar-accent: 0 0% 12%;
+    --sidebar-accent-foreground: 40 33% 96%;
+    --sidebar-border: 0 0% 16%;
+    --sidebar-ring: 28 96% 55%;
+  }
+
+  .dark {
+    --background: 0 0% 4%;
+    --foreground: 40 33% 96%;
+    --card: 0 0% 8%;
+    --card-foreground: 40 33% 96%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 40 33% 96%;
+    --primary: 28 96% 55%;
+    --primary-foreground: 0 0% 6%;
+    --secondary: 330 75% 48%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14%;
+    --muted-foreground: 30 12% 68%;
+    --accent: 48 100% 55%;
+    --accent-foreground: 0 0% 8%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 28 96% 55%;
+  }
+}
+
+@layer utilities {
+  .text-gradient-flame {
+    background-image: linear-gradient(105deg, #ffb020 0%, #ff6a00 40%, #ff2d6a 78%, #e91e8c 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .bg-stage-glow {
+    background:
+      radial-gradient(ellipse 80% 55% at 50% 0%, hsla(28, 96%, 55%, 0.22), transparent 60%),
+      radial-gradient(ellipse 50% 40% at 85% 30%, hsla(330, 85%, 55%, 0.18), transparent 55%),
+      radial-gradient(ellipse 40% 35% at 10% 70%, hsla(48, 100%, 55%, 0.08), transparent 50%),
+      hsl(var(--stage));
+  }
+
+  .border-flame {
+    border-image: linear-gradient(135deg, #ffb020, #ff2d6a, #ff6a00) 1;
+  }
+
+  .ring-brand {
+    box-shadow:
+      0 0 0 2px hsla(28, 96%, 55%, 0.45),
+      0 0 28px hsla(330, 85%, 55%, 0.35),
+      0 0 48px hsla(28, 96%, 55%, 0.2);
+  }
+}

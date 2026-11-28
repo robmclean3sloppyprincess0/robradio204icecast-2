@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://robradio204icecast.com/sitemap.xml
