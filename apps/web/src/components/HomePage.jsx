@@ -430,15 +430,15 @@ export default function HomePage() {
                         <a href="#schedule" className="hover:text-[hsl(var(--signal))]">
                             Schedule
                         </a>
-                        <a href={`mailto:${STATION.email}`} className="hover:text-[hsl(var(--hot-pink))]">
+                        <a href={`mailto:${robmclean1@hotmail.com}`} className="hover:text-[hsl(var(--hot-pink))]">
                             Contact
                         </a>
-                        <button
+                        <button>
                             type="button"
                             onClick={openCookiePreferences}
                             className="hover:text-[hsl(var(--signal))]"
-                        >
-                            Cookie settings
+                        >  
+                            Cookie Settings
                         </button>
                     </nav>
                     <p className="text-xs text-white/35">
