@@ -423,18 +423,17 @@ export default function HomePage() {
                                 {STATION.slogan} · {STATION.city}
                             </p>
                         </div>
-                    <nav>
-                            {className="flex flex-wrap gap-6 text-sm font-medium text-white/50">}
+                    <nav className="flex flex-wrap gap-6 text-sm font-medium text-white/50">
                             <a href="#listen" className="hover:text-[hsl(var(--signal))]">
                             Listen
                         </a>
                         <a href="#schedule" className="hover:text-[hsl(var(--signal))]">
                             Schedule
                         </a>
-                        <a href={`mailto:${robmclean1@hotmail.com}`} className="hover:text-[hsl(var(--hot-pink))]">
+                        <a href={`mailto:${'robmclean1@hotmail.com'}`} className="hover:text-[hsl(var(--hot-pink))]">
                             Contact
                         </a>
-                        <button>
+                        <button
                             type="button"
                             onClick={openCookiePreferences}
                             className="hover:text-[hsl(var(--signal))]"
