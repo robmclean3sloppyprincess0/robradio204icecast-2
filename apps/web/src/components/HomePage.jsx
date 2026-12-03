@@ -44,7 +44,7 @@ export default function HomePage() {
                 <div className="mx-auto flex max-w-[90rem] items-center justify-between gap-4 px-5 py-3">
                     <a href="#top" className="flex items-center gap-3">
                         <img
-                            src={LOGO}
+                            src={/rob_radio_live_from_peg_cutout.png}
                             alt="Rob Radio logo"
                             className="h-12 w-12 rounded-full object-cover ring-brand sm:h-14 sm:w-14"
                         />
@@ -86,7 +86,7 @@ export default function HomePage() {
             {/* Hero — Winnipeg skyline + brand energy */}
             <section id="top" className="relative flex min-h-[100dvh] items-end overflow-hidden pb-16 pt-28 sm:items-center sm:pb-24">
                 <img
-                    src={WINNIPEG_SKYLINE}
+                    src={/winnipeg1.jpg}
                     alt="Winnipeg skyline and Canadian Museum for Human Rights at dusk"
                     className="absolute inset-0 h-full w-full object-cover object-center"
                 />
@@ -165,7 +165,7 @@ export default function HomePage() {
                                 }}
                             />
                             <img
-                                src={LOGO}
+                                src={/rob_radio_live_from_peg_cutout.png}
                                 alt="Rob Radio — Live from the Peg logo with flaming guitar"
                                 className="relative mx-auto w-full max-w-sm drop-shadow-[0_20px_60px_rgba(0,0,0,0.65)] lg:max-w-md"
                             />
@@ -233,7 +233,7 @@ export default function HomePage() {
                     <Reveal>
                         <div className="relative overflow-hidden rounded-[28px]">
                             <img
-                                src={WINNIPEG_SKYLINE}
+                                src={/winnipeg1.jpg}
                                 alt="Dusk over downtown Winnipeg and the Human Rights Museum"
                                 className="aspect-[4/3] w-full object-cover"
                             />
@@ -241,7 +241,7 @@ export default function HomePage() {
                             <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
                                 <p className="font-display text-3xl text-[hsl(var(--cream))] sm:text-4xl">Winnipeg, MB</p>
                                 <p className="mt-1 text-sm font-medium uppercase tracking-[0.25em] text-[hsl(var(--signal))]">
-                                    Home of the Peg signal
+                                    Home of Rob Radio 204 in the Peg!
                                 </p>
                             </div>
                             <div
@@ -392,7 +392,7 @@ export default function HomePage() {
                             </p>
                             <div className="relative mt-8 flex flex-wrap gap-3">
                                 <a
-                                    href={`mailto:${STATION.email}`}
+                                    href={`mailto:${robmclean1@hotmail.com}`}
                                     className="inline-flex min-h-[48px] items-center rounded-full px-7 font-display text-xl text-black transition-transform hover:scale-[1.03] active:scale-[0.98]"
                                     style={{
                                         background:
@@ -402,7 +402,7 @@ export default function HomePage() {
                                     {STATION.email}
                                 </a>
                                 <a
-                                    href={`tel:${STATION.phone}`}
+                                    href={`tel:${2042556673}`}
                                     className="inline-flex min-h-[48px] items-center rounded-full border border-white/20 bg-white/5 px-6 font-display text-xl text-[hsl(var(--cream))] transition-colors hover:border-[hsl(var(--hot-pink))]/60 hover:bg-white/10"
                                 >
                                     {STATION.phone}
@@ -416,7 +416,7 @@ export default function HomePage() {
             <footer className="border-t border-white/10 bg-black">
                 <div className="mx-auto flex max-w-[90rem] flex-col gap-8 px-5 py-12 sm:flex-row sm:items-center sm:justify-between">
                     <div className="flex items-center gap-4">
-                        <img src={LOGO} alt="" className="h-12 w-12 rounded-full object-cover ring-brand" />
+                        <img src={/rob_radio_live_from_peg_cutout.png} alt="" className="h-12 w-12 rounded-full object-cover ring-brand" />
                         <div>
                             <p className="font-display text-2xl leading-none text-[hsl(var(--cream))]">Rob Radio</p>
                             <p className="mt-1 text-xs font-semibold uppercase tracking-[0.3em] text-[hsl(var(--signal))]">
