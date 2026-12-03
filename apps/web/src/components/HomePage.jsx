@@ -436,8 +436,7 @@ export default function HomePage() {
                         <button
                             type="button"
                             onClick={openCookiePreferences}
-                            className="hover:text-[hsl(var(--signal))]"
-                        >  
+                            className="hover:text-[hsl(var(--signal))]">  
                             Cookie Settings
                         </button>
                     </nav>
