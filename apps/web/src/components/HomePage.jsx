@@ -44,7 +44,7 @@ export default function HomePage() {
                 <div className="mx-auto flex max-w-[90rem] items-center justify-between gap-4 px-5 py-3">
                     <a href="#top" className="flex items-center gap-3">
                         <img
-                            src={/rob_radio_live_from_peg_cutout.png}
+                            src="/rob_radio_live_from_peg_cutout.png"
                             alt="Rob Radio logo"
                             className="h-12 w-12 rounded-full object-cover ring-brand sm:h-14 sm:w-14"
                         />
@@ -86,7 +86,7 @@ export default function HomePage() {
             {/* Hero — Winnipeg skyline + brand energy */}
             <section id="top" className="relative flex min-h-[100dvh] items-end overflow-hidden pb-16 pt-28 sm:items-center sm:pb-24">
                 <img
-                    src={/winnipeg1.jpg}
+                    src="/winnipeg1.jpg"
                     alt="Winnipeg skyline and Canadian Museum for Human Rights at dusk"
                     className="absolute inset-0 h-full w-full object-cover object-center"
                 />
@@ -165,7 +165,7 @@ export default function HomePage() {
                                 }}
                             />
                             <img
-                                src={/rob_radio_live_from_peg_cutout.png}
+                                src="/rob_radio_live_from_peg_cutout.png"
                                 alt="Rob Radio — Live from the Peg logo with flaming guitar"
                                 className="relative mx-auto w-full max-w-sm drop-shadow-[0_20px_60px_rgba(0,0,0,0.65)] lg:max-w-md"
                             />
@@ -233,7 +233,7 @@ export default function HomePage() {
                     <Reveal>
                         <div className="relative overflow-hidden rounded-[28px]">
                             <img
-                                src={/winnipeg1.jpg}
+                                src="/winnipeg1.jpg"
                                 alt="Dusk over downtown Winnipeg and the Human Rights Museum"
                                 className="aspect-[4/3] w-full object-cover"
                             />
