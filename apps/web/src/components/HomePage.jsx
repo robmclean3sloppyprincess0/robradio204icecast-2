@@ -422,7 +422,6 @@ export default function HomePage() {
                             <p className="mt-1 text-xs font-semibold uppercase tracking-[0.3em] text-[hsl(var(--signal))]">
                                 {STATION.slogan} · {STATION.city}
                             </p>
-                        </div>
                     </div>
                     <nav className="flex flex-wrap gap-6 text-sm font-medium text-white/50">
                         <a href="#listen" className="hover:text-[hsl(var(--signal))]">
