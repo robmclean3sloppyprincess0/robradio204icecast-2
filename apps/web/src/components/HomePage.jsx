@@ -392,7 +392,7 @@ export default function HomePage() {
                             </p>
                             <div className="relative mt-8 flex flex-wrap gap-3">
                                 <a
-                                    href={`mailto:${robmclean1@hotmail.com}`}
+                                    href="mailto:robmclean1@hotmail.com"
                                     className="inline-flex min-h-[48px] items-center rounded-full px-7 font-display text-xl text-black transition-transform hover:scale-[1.03] active:scale-[0.98]"
                                     style={{
                                         background:
