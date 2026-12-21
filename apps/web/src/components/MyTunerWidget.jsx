@@ -1,25 +1,39 @@
-import React, { useEffect, useRef } from 'react';
-import widgetSnippet from './mytuner-widget.html?raw';
+import React, { useEffect, useRef, useState } from 'react';
 
-// myTuner's embed snippet relies on inline <script> tags, which React won't execute,
-// so the markup is injected client-side and each script is re-created to run it.
+const PLAYER_SRC = '/mytuner-player.html';
+const INITIAL_HEIGHT = 77;
+
+// The myTuner embed runs in its own page so its scripts (which reload the page on
+// network errors) can't affect the homepage. The iframe grows to fit the widget.
 export default function MyTunerWidget() {
-    const containerRef = useRef(null);
+    const iframeRef = useRef(null);
+    const observerRef = useRef(null);
+    const [height, setHeight] = useState(INITIAL_HEIGHT);
+
+    const fitToContent = () => {
+        observerRef.current?.disconnect();
+        const doc = iframeRef.current?.contentDocument;
+        if (!doc?.body) return;
+
+        const observer = new ResizeObserver(() => setHeight(doc.documentElement.scrollHeight));
+        observer.observe(doc.body);
+        observerRef.current = observer;
+    };
 
     useEffect(() => {
-        const container = containerRef.current;
-        if (!container || container.dataset.loaded) return;
-        container.dataset.loaded = 'true';
+        if (iframeRef.current?.contentDocument?.readyState === 'complete') fitToContent();
 
-        const template = document.createElement('template');
-        template.innerHTML = widgetSnippet;
-        for (const original of template.content.querySelectorAll('script')) {
-            const script = document.createElement('script');
-            script.textContent = original.textContent;
-            original.replaceWith(script);
-        }
-        container.append(template.content);
+        return () => observerRef.current?.disconnect();
     }, []);
 
-    return <div ref={containerRef} className="overflow-hidden rounded-2xl" />;
+    return (
+        <iframe
+            ref={iframeRef}
+            src={PLAYER_SRC}
+            title="Rob Radio 204 on myTuner"
+            onLoad={fitToContent}
+            style={{ height }}
+            className="block w-full rounded-2xl border-0"
+        />
+    );
 }
