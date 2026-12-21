@@ -4,11 +4,11 @@ export const STATION = {
     name: 'Rob Radio 204',
     tagline: 'Live from the Peg — Winnipeg independent radio, around the clock.',
     // Direct listen URL from AzuraCast (Station > Streams > Public URL)
-    streamUrl: 'https://liverobradio204antmedia.com:10443/listen/rob_radio_204/robradio204',
+    streamUrl: 'https://radio.liverobradio204antmedia.com/listen/rob_radio_204/robradio204',
     mountPoint: '/radio.mp3',
     streamFormat: '192 kbps MP3',
     // AzuraCast public "now playing" JSON endpoint
-    nowPlayingUrl: 'http://93.127.216.35/api/nowplaying/rob_radio_204',
+    nowPlayingUrl: 'https://radio.liverobradio204antmedia.com/api/nowplaying/rob_radio_204',
     email: 'robmclean1@hotmail.com',
     phone: '204-792-0415',
     city: 'Winnipeg, MB',
