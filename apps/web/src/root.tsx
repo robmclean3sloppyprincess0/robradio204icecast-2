@@ -66,6 +66,13 @@ export function Layout({ children }: { children: React.ReactNode }) {
 				<Meta />
 				<Links />
 				<HorizonsPreviewScripts />
+				{/* Umami visitor stats: cookieless, so it needs no consent gate. Counts only the live domains. */}
+				<script
+					defer
+					src="https://stats.robradio204icecast.com/script.js"
+					data-website-id="9dd347b9-a72f-4ca6-ad2e-049c263192ec"
+					data-domains="robradio204icecast.com,www.robradio204icecast.com"
+				/>
 			</head>
 			<body suppressHydrationWarning>
 				<div id="root">{children}</div>
