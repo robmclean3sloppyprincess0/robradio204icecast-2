@@ -45,12 +45,12 @@ export default function HomePage() {
                     <a href="#top" className="flex items-center gap-3">
                         <img
                             src={LOGO}
-                            alt="Rob Radio logo"
+                            alt="Rob Radio 204 logo"
                             className="h-12 w-12 rounded-full object-cover ring-brand sm:h-14 sm:w-14"
                         />
                         <div className="leading-none">
                             <span className="font-display block text-2xl text-[hsl(var(--cream))] sm:text-3xl">
-                                Rob Radio
+                                {STATION.name}
                             </span>
                             <span className="text-[10px] font-semibold uppercase tracking-[0.35em] text-[hsl(var(--signal))]">
                                 {STATION.slogan}
@@ -88,9 +88,9 @@ export default function HomePage() {
                 <img
                     src={WINNIPEG_SKYLINE}
                     alt="Winnipeg skyline and Canadian Museum for Human Rights at dusk"
-                    className="absolute inset-0 h-full w-full object-cover object-center"
+                    className="absolute inset-0 h-full w-full object-cover object-center opacity-40 mix-blend-luminosity"
                 />
-                <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/55 to-[hsl(var(--stage))]" />
+                <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-[hsl(var(--stage))]" />
                 <div
                     className="absolute inset-0 opacity-80"
                     style={{
@@ -117,7 +117,7 @@ export default function HomePage() {
                         <Reveal delay={0.06}>
                             <h1 className="mt-6 font-display text-[clamp(4rem,14vw,9.5rem)] leading-[0.88] text-[hsl(var(--cream))]">
                                 Rob
-                                <span className="text-gradient-flame"> Radio</span>
+                                <span className="text-gradient-flame"> Radio 204</span>
                             </h1>
                         </Reveal>
                         <Reveal delay={0.12}>
@@ -166,7 +166,7 @@ export default function HomePage() {
                             />
                             <img
                                 src={LOGO}
-                                alt="Rob Radio — Live from the Peg logo with flaming guitar"
+                                alt="Rob Radio 204 — Live from the Peg logo with flaming guitar"
                                 className="relative mx-auto w-full max-w-sm drop-shadow-[0_20px_60px_rgba(0,0,0,0.65)] lg:max-w-md"
                             />
                         </div>
@@ -264,7 +264,16 @@ export default function HomePage() {
                         </Reveal>
                         <Reveal delay={0.08}>
                             <p className="mt-5 text-base leading-relaxed text-white/65 sm:text-lg">
-                                Rob Radio is a one-person independent station broadcasting out of Winnipeg, MB and has been broadcasting this stream for over a year on its video counterpart Rob Radio 204 which is a video/audio stream. I am licensed by SOCAN here in Canada. I started streaming over 10 years ago with the original Rob Radio on a VPS and using Winamp and the DSP Plugin. Fast forward to Owncast and Azuracast for these broadcasts at the present day.
+                                Rob Radio 204 is a one-person, independent station cranking it up live from Winnipeg, MB. This stream has been rocking for over a year on its video sidekick,{' '}
+                                <a
+                                    href="https://www.robradio204.com"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="font-semibold text-[hsl(var(--signal))] underline-offset-4 hover:underline"
+                                >
+                                    www.robradio204.com
+                                </a>
+                                , and every track is fully licensed through SOCAN here in Canada. My journey started more than 10 years ago with the original Rob Radio, running on a VPS with nothing but Winamp and the DSP plugin. Fast-forward to today, and the broadcasts are powered by Owncast and AzuraCast: same passion, way better gear.
                             </p>
                         </Reveal>
                         <div className="mt-10 space-y-0 divide-y divide-white/10 border-y border-white/10">
@@ -418,7 +427,7 @@ export default function HomePage() {
                     <div className="flex items-center gap-4">
                         <img src={LOGO} alt="" className="h-12 w-12 rounded-full object-cover ring-brand" />
                         <div>
-                            <p className="font-display text-2xl leading-none text-[hsl(var(--cream))]">Rob Radio</p>
+                            <p className="font-display text-2xl leading-none text-[hsl(var(--cream))]">{STATION.name}</p>
                             <p className="mt-1 text-xs font-semibold uppercase tracking-[0.3em] text-[hsl(var(--signal))]">
                                 {STATION.slogan} · {STATION.city}
                             </p>
