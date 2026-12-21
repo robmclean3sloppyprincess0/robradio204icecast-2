@@ -35,7 +35,12 @@ const LISTEN_APPS = [
         blurb: 'Smart speakers, phones and smart TVs',
         href: 'https://mytuner-radio.com/radio/rob-radio-204-canada-523992/',
     },
-    { name: 'TuneIn', logo: '/apps/tunein.png', blurb: 'Smart speakers, phones and smart TVs' },
+    {
+        name: 'TuneIn',
+        logo: '/apps/tunein.png',
+        blurb: 'Smart speakers, phones and smart TVs',
+        href: 'https://tunein.com/radio/Rob-Radio-204-s362504/',
+    },
     { name: 'Google Play', logo: '/apps/google-play.png', blurb: 'Grab the Android app on the Play Store' },
 ];
 
