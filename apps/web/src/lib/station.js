@@ -16,9 +16,7 @@ export const STATION = {
 };
 
 // Station badge — glowing guitar / amp logo
-export const LOGO =
-    'https://horizons-cdn.hostinger.com/a90254cb-5644-4977-8bc9-eb530f23f9f6/abbd74c00768d42535fcaac068040d55d.png';
+export const LOGO = '/rob_radio_live_from_peg_cutout.png';
 
 // Canadian Museum for Human Rights / Winnipeg skyline at dusk
-export const WINNIPEG_SKYLINE =
-    'https://horizons-cdn.hostinger.com/a90254cb-5644-4977-8bc9-eb530f23f9f6/167b32efb085b2bce97a5ac71582e5deb4.jpg';
+export const WINNIPEG_SKYLINE = '/winnipeg1.jpg';
