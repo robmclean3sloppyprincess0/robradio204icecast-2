@@ -27,6 +27,12 @@ const SCHEDULE = [
     },
 ];
 
+const LISTEN_APPS = [
+    { name: 'myTuner', logo: '/apps/mytuner.jpg', blurb: 'Smart speakers, phones and smart TVs' },
+    { name: 'TuneIn', logo: '/apps/tunein.png', blurb: 'Smart speakers, phones and smart TVs' },
+    { name: 'Google Play', logo: '/apps/google-play.png', blurb: 'Grab the Android app on the Play Store' },
+];
+
 const TICKER = [
     'Live from the Peg',
     'Winnipeg, MB',
@@ -194,6 +200,38 @@ export default function HomePage() {
                     </Reveal>
                     <Reveal delay={0.08}>
                         <StreamPlayer />
+                    </Reveal>
+                    <Reveal delay={0.12}>
+                        <div className="mt-12">
+                            <p className="text-[11px] font-semibold uppercase tracking-[0.4em] text-[hsl(var(--gold))]">
+                                Listen anywhere
+                            </p>
+                            <h3 className="mt-2 font-display text-3xl text-[hsl(var(--cream))] sm:text-4xl">
+                                Rob Radio 204 is on your favourite apps
+                            </h3>
+                            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/60 sm:text-base">
+                                Find us on myTuner and TuneIn for smart devices and TVs, and download us from the Google Play
+                                Store. Wherever you are, the Peg is just a tap away.
+                            </p>
+                            <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+                                {LISTEN_APPS.map((app) => (
+                                    <li
+                                        key={app.name}
+                                        className="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/5 p-4 transition-colors hover:border-[hsl(var(--signal))]/50"
+                                    >
+                                        <img
+                                            src={app.logo}
+                                            alt={`${app.name} logo`}
+                                            className="h-16 w-24 shrink-0 rounded-xl bg-white object-contain"
+                                        />
+                                        <div>
+                                            <p className="font-display text-xl text-[hsl(var(--cream))]">{app.name}</p>
+                                            <p className="text-xs text-white/55">{app.blurb}</p>
+                                        </div>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
                     </Reveal>
                 </div>
             </section>
