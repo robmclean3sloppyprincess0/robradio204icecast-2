@@ -21,7 +21,6 @@ html, body { margin: 0; background: transparent; }
     var MAX_LOADS = 3;
     var loads = Number(sessionStorage.getItem(RELOAD_KEY) || 0) + 1;
     sessionStorage.setItem(RELOAD_KEY, String(loads));
-    setTimeout(function () { sessionStorage.removeItem(RELOAD_KEY); }, 15000);
 
     var widget = document.getElementById(WIDGET_ID);
     if (loads > MAX_LOADS) {
@@ -44,6 +43,14 @@ html, body { margin: 0; background: transparent; }
             playButton.click();
         }
     });
+
+    // myTuner enables the play button once registration succeeds.
+    new MutationObserver(function (mutations, observer) {
+        if (!playButton.classList.contains('disabled')) {
+            sessionStorage.removeItem(RELOAD_KEY);
+            observer.disconnect();
+        }
+    }).observe(playButton, { attributes: true, attributeFilter: ['class'] });
 
     function loadScript(src, onload) {
         var script = document.createElement('script');
