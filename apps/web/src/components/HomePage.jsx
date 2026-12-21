@@ -2,6 +2,7 @@ import React from 'react';
 import { Flame, Mic2, Radio, Waves, Zap } from 'lucide-react';
 import Reveal from '@/components/Reveal';
 import StreamPlayer from '@/components/StreamPlayer';
+import MyTunerWidget from '@/components/MyTunerWidget';
 import { LOGO, STATION, WINNIPEG_SKYLINE } from '@/lib/station';
 import { openCookiePreferences } from '@/lib/cookie-consent';
 
@@ -28,7 +29,12 @@ const SCHEDULE = [
 ];
 
 const LISTEN_APPS = [
-    { name: 'myTuner', logo: '/apps/mytuner.jpg', blurb: 'Smart speakers, phones and smart TVs' },
+    {
+        name: 'myTuner',
+        logo: '/apps/mytuner.jpg',
+        blurb: 'Smart speakers, phones and smart TVs',
+        href: 'https://mytuner-radio.com/radio/rob-radio-204-canada-523992/',
+    },
     { name: 'TuneIn', logo: '/apps/tunein.png', blurb: 'Smart speakers, phones and smart TVs' },
     { name: 'Google Play', logo: '/apps/google-play.png', blurb: 'Grab the Android app on the Play Store' },
 ];
@@ -214,23 +220,35 @@ export default function HomePage() {
                                 Store. Wherever you are, the Peg is just a tap away.
                             </p>
                             <ul className="mt-6 grid gap-4 sm:grid-cols-3">
-                                {LISTEN_APPS.map((app) => (
-                                    <li
-                                        key={app.name}
-                                        className="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/5 p-4 transition-colors hover:border-[hsl(var(--signal))]/50"
-                                    >
-                                        <img
-                                            src={app.logo}
-                                            alt={`${app.name} logo`}
-                                            className="h-16 w-24 shrink-0 rounded-xl bg-white object-contain"
-                                        />
-                                        <div>
-                                            <p className="font-display text-xl text-[hsl(var(--cream))]">{app.name}</p>
-                                            <p className="text-xs text-white/55">{app.blurb}</p>
-                                        </div>
-                                    </li>
-                                ))}
+                                {LISTEN_APPS.map((app) => {
+                                    const Card = app.href ? 'a' : 'div';
+                                    const linkProps = app.href
+                                        ? { href: app.href, target: '_blank', rel: 'noopener noreferrer' }
+                                        : {};
+
+                                    return (
+                                        <li key={app.name}>
+                                            <Card
+                                                {...linkProps}
+                                                className="flex h-full items-center gap-4 rounded-2xl border border-white/10 bg-white/5 p-4 transition-colors hover:border-[hsl(var(--signal))]/50"
+                                            >
+                                                <img
+                                                    src={app.logo}
+                                                    alt={`${app.name} logo`}
+                                                    className="h-16 w-24 shrink-0 rounded-xl bg-white object-contain"
+                                                />
+                                                <div>
+                                                    <p className="font-display text-xl text-[hsl(var(--cream))]">{app.name}</p>
+                                                    <p className="text-xs text-white/55">{app.blurb}</p>
+                                                </div>
+                                            </Card>
+                                        </li>
+                                    );
+                                })}
                             </ul>
+                            <div className="mt-6">
+                                <MyTunerWidget />
+                            </div>
                         </div>
                     </Reveal>
                 </div>
