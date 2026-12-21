@@ -22,15 +22,18 @@ html, body { margin: 0; background: transparent; }
     var loads = Number(sessionStorage.getItem(RELOAD_KEY) || 0) + 1;
     sessionStorage.setItem(RELOAD_KEY, String(loads));
 
-    var widget = document.getElementById(WIDGET_ID);
-    if (loads > MAX_LOADS) {
+    function showFallback() {
         var link = document.createElement('a');
         link.className = 'fallback';
         link.href = STATION_URL;
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
         link.textContent = 'Listen to Rob Radio 204 on myTuner';
-        widget.replaceWith(link);
+        document.getElementById(WIDGET_ID).replaceWith(link);
+    }
+
+    if (loads > MAX_LOADS) {
+        showFallback();
         return;
     }
     var playButton = document.getElementById(WIDGET_ID + 'play-button');
@@ -56,6 +59,7 @@ html, body { margin: 0; background: transparent; }
         var script = document.createElement('script');
         script.src = src;
         script.onload = onload;
+        script.onerror = showFallback;
         document.head.appendChild(script);
     }
 
