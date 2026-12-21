@@ -55,7 +55,7 @@ const TICKER = [
     'Rob Radio 204',
     'No ads. No paywall.',
     'Manitoba independent radio',
-    '128 kbps MP3',
+    STATION.streamFormat,
 ];
 
 export default function HomePage() {
@@ -359,7 +359,7 @@ export default function HomePage() {
                                 {
                                     icon: Waves,
                                     title: 'Straight to your speakers',
-                                    body: 'A 128 kbps MP3 stream for the browser, VLC, Winamp, or any internet-radio app.',
+                                    body: 'A 192 kbps MP3 stream for the browser, VLC, Winamp, or any internet-radio app.',
                                     tint: 'text-[hsl(var(--gold))]',
                                 },
                             ].map(({ icon: Icon, title, body, tint }, i) => (
