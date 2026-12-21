@@ -41,7 +41,12 @@ const LISTEN_APPS = [
         blurb: 'Smart speakers, phones and smart TVs',
         href: 'https://tunein.com/radio/Rob-Radio-204-s362504/',
     },
-    { name: 'Google Play', logo: '/apps/google-play.png', blurb: 'Grab the Android app on the Play Store' },
+    {
+        name: 'Google Play',
+        logo: '/apps/google-play.png',
+        blurb: 'Grab the Android app on the Play Store',
+        href: 'https://play.google.com/store/apps/details?id=com.robradio204.app',
+    },
 ];
 
 const TICKER = [
